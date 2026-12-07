@@ -3,27 +3,65 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio - Award-Winning Web Development Agency</title>
-    <meta name="description" content="Explore our portfolio of cutting-edge websites and digital experiences. We craft high-performance web solutions that drive results for innovative companies." />
-    <meta name="keywords" content="web development, portfolio, case studies, digital agency, web design" />
-    <meta name="author" content="Your Company Name" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      document.documentElement.classList.add('js');
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');
+    </script>
+    <title>Samuel Okon | AI and automation engineer</title>
+    <meta name="description" content="AI engineer in Abuja building LangGraph agents with human approval, self-checking RAG and computer vision in production. Open to AI engineer roles." />
+    <meta name="theme-color" content="#060608" />
+    <link rel="canonical" href="https://samswift-portfolio.vercel.app/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-    <meta property="og:title" content="Portfolio - Award-Winning Web Development Agency" />
-    <meta property="og:description" content="Explore our portfolio of cutting-edge websites and digital experiences." />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
-
+    <meta property="og:site_name" content="Samuel Okon" />
+    <meta property="og:title" content="Samuel Okon | AI and automation engineer" />
+    <meta property="og:description" content="Agents, retrieval systems and vision models built for production. Portfolio of Samuel Okon, AI engineer in Abuja." />
+    <meta property="og:url" content="https://samswift-portfolio.vercel.app/" />
+    <meta property="og:image" content="https://samswift-portfolio.vercel.app/og.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Portfolio - Award-Winning Web Development Agency" />
-    <meta name="twitter:description" content="Explore our portfolio of cutting-edge websites and digital experiences." />
-    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
-  </head>
 
+    <link rel="preload" href="/fonts/clash-display-600-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/switzer-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Samuel Okon",
+        "jobTitle": "AI and automation engineer",
+        "url": "https://samswift-portfolio.vercel.app/",
+        "email": "mailto:samueludofia94@gmail.com",
+        "address": { "@type": "PostalAddress", "addressLocality": "Abuja", "addressCountry": "NG" },
+        "alumniOf": "Federal University of Technology Owerri",
+        "sameAs": [
+          "https://github.com/SamyySwift",
+          "https://www.linkedin.com/in/SamyySwift"
+        ]
+      }
+    </script>
+  </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div id="gl" aria-hidden="true"></div>
+
+    <div id="curtain" aria-hidden="true">
+      <div class="curtain__panel"><span class="curtain__label" data-curtain-label></span></div>
+    </div>
+
+    <div id="loader" role="status" aria-label="Loading">
+      <div class="loader__top" data-loader-out>
+        <span>Samuel Okon</span>
+        <span>AI engineer, Abuja</span>
+      </div>
+      <div class="loader__inner">
+        <span class="loader__count" data-loader-out data-loader-count>000</span>
+      </div>
+      <div class="loader__bar" data-loader-bar></div>
+    </div>
+
     <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
